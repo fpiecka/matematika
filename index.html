@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matematika Hrou</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Matematika</h1>
+            <nav class="category-nav">
+                <button class="nav-btn active" data-category="basic">Násobenie a delenie</button>
+                <button class="nav-btn" data-category="written-mul">Písomné násobenie</button>
+                <button class="nav-btn" data-category="written-add-sub">Písomné sčítanie/odčítanie</button>
+            </nav>
+        </header>
+
+        <main class="problem-area">
+            <div id="problem-container" class="problem-container">
+                <!-- Problem will be generated here -->
+            </div>
+
+            <div class="input-area">
+                <div class="input-group">
+                    <label for="answer-input">Výsledok</label>
+                    <input type="number" id="answer-input" placeholder="?" autocomplete="off">
+                </div>
+                <div class="input-group" id="remainder-group" style="display: none;">
+                    <label for="remainder-input">Zvyšok</label>
+                    <input type="number" id="remainder-input" value="0" autocomplete="off">
+                </div>
+                <button id="submit-btn" class="submit-btn">Potvrdiť</button>
+            </div>
+        </main>
+
+        <div id="success-overlay" class="success-overlay">
+            <div class="success-message">Správne!</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
