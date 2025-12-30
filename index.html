@@ -31,11 +31,13 @@
             <div class="input-area">
                 <div class="input-group">
                     <label for="answer-input">Výsledok</label>
-                    <input type="number" id="answer-input" placeholder="?" autocomplete="off">
+                    <input type="number" id="answer-input" placeholder="?" autocomplete="off" inputmode="numeric"
+                        pattern="[0-9]*">
                 </div>
                 <div class="input-group" id="remainder-group" style="display: none;">
                     <label for="remainder-input">Zvyšok</label>
-                    <input type="number" id="remainder-input" value="0" autocomplete="off">
+                    <input type="number" id="remainder-input" value="0" autocomplete="off" inputmode="numeric"
+                        pattern="[0-9]*">
                 </div>
                 <button id="submit-btn" class="submit-btn">Potvrdiť</button>
             </div>
